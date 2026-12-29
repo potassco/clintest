@@ -16,6 +16,7 @@ To avoid wasting time on unnecessary computation, clintest monitors the outcome 
 As soon as the outcome is certain, it tells the solver to stop searching for further solutions.
 
 Since clintest focuses on the specifics of clingo programs, it works best in combination with a general-purpose test framework such as pytest.
+See [Using pytest](pytest.md) for examples with test functions, fixtures and parametrization.
 
 ## Installation
 
